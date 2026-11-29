@@ -189,7 +189,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/styles.css?v=20261128b">
+  <link rel="stylesheet" href="/assets/styles.css?v=20261129">
 </head>
 <body>
 
@@ -201,6 +201,7 @@
       <nav class="nav" aria-label="Main">
         <a href="#story">Our Story</a>
         <a href="#menu">Menu</a>
+        <a href="#gallery">Gallery</a>
         <a href="#catering">Catering</a>
         <a href="#how">How to Order</a>
         <a href="#faq">FAQ</a>
@@ -314,6 +315,45 @@
         </div>
         <p class="center"><a class="btn js-call" href="tel:+12404812399">📞 Call to Order</a></p>
       </div>
+    </section>
+
+
+    <!-- GALLERY -->
+    <section id="gallery" class="section">
+      <div class="wrap">
+        <h2>Gallery</h2>
+        <p class="section-lede">Fresh off the grill, the way suya is meant to be served: on newspaper, with onions, cucumber and plenty of yaji.</p>
+        <div class="gallery">
+          <figure class="g-item">
+            <button type="button" class="g-open" data-full="/assets/img/suya-plate-onions.jpg" data-alt="Beef suya with red onions and cucumber, dusted in yaji, served on newspaper" aria-label="View larger: Beef suya with red onions and cucumber, dusted in yaji, served on newspaper">
+              <picture>
+                <source srcset="/assets/img/suya-plate-onions.webp" type="image/webp">
+                <img src="/assets/img/suya-plate-onions.jpg" alt="Beef suya with red onions and cucumber, dusted in yaji, served on newspaper" loading="lazy" decoding="async">
+              </picture>
+            </button>
+          </figure>
+          <figure class="g-item">
+            <button type="button" class="g-open" data-full="/assets/img/suya-yaji-closeup.jpg" data-alt="Close-up of beef suya coated in ground yaji spice with onions and cucumber" aria-label="View larger: Close-up of beef suya coated in ground yaji spice with onions and cucumber">
+              <picture>
+                <source srcset="/assets/img/suya-yaji-closeup.webp" type="image/webp">
+                <img src="/assets/img/suya-yaji-closeup.jpg" alt="Close-up of beef suya coated in ground yaji spice with onions and cucumber" loading="lazy" decoding="async">
+              </picture>
+            </button>
+          </figure>
+          <figure class="g-item">
+            <button type="button" class="g-open" data-full="/assets/img/beef-suya.jpg" data-alt="Plate of beef suya coated in yaji, with sliced onions and tomatoes" aria-label="View larger: Plate of beef suya coated in yaji, with sliced onions and tomatoes">
+              <picture>
+                <source srcset="/assets/img/beef-suya.webp" type="image/webp">
+                <img src="/assets/img/beef-suya.jpg" alt="Plate of beef suya coated in yaji, with sliced onions and tomatoes" loading="lazy" decoding="async">
+              </picture>
+            </button>
+          </figure>
+        </div>
+      </div>
+      <dialog class="lightbox" id="lightbox" aria-label="Photo viewer">
+        <button type="button" class="lb-close" aria-label="Close">×</button>
+        <img alt="">
+      </dialog>
     </section>
 
     <!-- CATERING -->
@@ -430,6 +470,6 @@
   <!-- Sticky call bar for phones -->
   <a class="callbar js-call" href="tel:+12404812399">📞 Call to Order</a>
 
-  <script src="/assets/main.js?v=20261128b" defer></script>
+  <script src="/assets/main.js?v=20261129" defer></script>
 </body>
 </html>

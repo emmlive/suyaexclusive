@@ -135,3 +135,15 @@ document.querySelectorAll(".week li").forEach(li => {
     else if (!e.isIntersecting) running = false;
   }).observe(box);
 })();
+
+// Gallery lightbox
+(() => {
+  const lb = document.getElementById("lightbox");
+  if (!lb || !lb.showModal) return;
+  const img = lb.querySelector("img");
+  document.querySelectorAll(".g-open").forEach(b => b.addEventListener("click", () => {
+    img.src = b.dataset.full; img.alt = b.dataset.alt; lb.showModal();
+  }));
+  lb.querySelector(".lb-close").addEventListener("click", () => lb.close());
+  lb.addEventListener("click", e => { if (e.target === lb) lb.close(); });
+})();
